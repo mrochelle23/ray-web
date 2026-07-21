@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Raywood Industries</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        /* Shared Style Base Variables */
+        :root {
+            --clr-white: #ffffff;
+            --clr-black: #121212;
+            --clr-gray-light: #f5f5f5;
+            --clr-gray-md: #e5e5e5;
+            --clr-gray-text: #6a6a6a;
+            --clr-red: #d32f2f;
+            --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: var(--font-main); color: var(--clr-black); background: var(--clr-white); line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Navigation Elements */
+        .announcement-bar { background: var(--clr-black); color: var(--clr-white); text-align: center; padding: 8px 20px; font-size: 13px; text-transform: uppercase; }
+        header { position: sticky; top: 0; background: rgba(255, 255, 255, 0.97); border-bottom: 1px solid var(--clr-gray-md); z-index: 1000; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+        .logo { font-size: 22px; font-weight: 800; text-transform: uppercase; text-decoration: none; color: var(--clr-black); }
+        .logo span { color: var(--clr-red); }
+        .nav-links { display: flex; list-style: none; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--clr-black); font-size: 14px; text-transform: uppercase; }
+        .nav-links a:hover, .nav-links a.active { color: var(--clr-red); }
+        .nav-cta { background-color: var(--clr-red); color: var(--clr-white); padding: 10px 20px; text-decoration: none; font-size: 13px; text-transform: uppercase; }
+
+        /* Subpage Header Banner */
+        .page-header {
+            background-color: var(--clr-gray-light);
+            padding: 60px 0;
+            border-bottom: 1px solid var(--clr-gray-md);
+            text-align: center;
+        }
+        .page-header h1 { font-size: 36px; text-transform: uppercase; margin-bottom: 10px; }
+        .page-header p { color: var(--clr-gray-text); font-size: 16px; max-width: 700px; margin: 0 auto; }
+
+        /* Detailed Service Blocks Layout */
+        .service-block { padding: 60px 0; border-bottom: 1px solid var(--clr-gray-md); }
+        .service-block:last-of-type { border-bottom: none; }
+        .service-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 50px; }
+        
+        .service-meta h2 { text-transform: uppercase; font-size: 24px; color: var(--clr-black); margin-bottom: 15px; position: relative; }
+        .service-meta h2::after { content: ''; display: block; width: 40px; height: 3px; background: var(--clr-red); margin-top: 10px; }
+        .service-meta p { color: var(--clr-gray-text); font-size: 15px; }
+
+        .service-details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .detail-item h3 { text-transform: uppercase; font-size: 16px; margin-bottom: 10px; color: var(--clr-black); }
+        .detail-item p { font-size: 14px; color: var(--clr-gray-text); margin-bottom: 10px; }
+        
+        .detail-list { list-style: none; }
+        .detail-list li { font-size: 13px; color: var(--clr-black); padding-left: 15px; position: relative; margin-bottom: 6px; }
+        .detail-list li::before { content: ""; position: absolute; left: 0; top: 8px; width: 5px; height: 5px; background: var(--clr-red); }
+
+        /* Footer Elements */
+        footer { background-color: var(--clr-black); color: var(--clr-white); padding: 60px 0 30px 0; border-top: 4px solid var(--clr-red); margin-top: 40px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; border-bottom: 1px solid #2a2a2a; padding-bottom: 40px; margin-bottom: 30px; }
+        .footer-brand h3 { font-size: 24px; text-transform: uppercase; margin-bottom: 15px; }
+        .footer-brand h3 span { color: var(--clr-red); }
+        .footer-brand p { color: #b0b0b0; font-size: 14px; max-width: 500px; }
+        .footer-contact h4 { text-transform: uppercase; font-size: 14px; margin-bottom: 15px; }
+        .footer-contact p { color: #b0b0b0; font-size: 14px; margin-bottom: 8px; }
+        .footer-bottom { display: flex; justify-content: space-between; font-size: 12px; color: var(--clr-gray-text); }
+
+        @media (max-width: 768px) {
+            .nav-links, .nav-cta { display: none; }
+            .service-grid, .service-details-grid { grid-template-columns: 1fr; gap: 30px; }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="announcement-bar">Warehousing on Demand & Tailored Industrial Operations</div>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Raywood<span>Industries</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="warehousing.html">Warehousing</a></li>
+                <li><a href="value-added.html">Value-Added</a></li>
+                <li><a href="shipping.html">Shipping</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="nav-cta">Get Started</a>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Comprehensive Core Services</h1>
+            <p>From short-term seasonal expansions to integrated ongoing industrial system deployments, we scale specialized human capital and system designs to fulfill precise requirements.</p>
+        </div>
+    </div>
+
+    <main class="container">
+        
+        <!-- Block 1: Warehousing -->
+        <div class="service-block">
+            <div class="service-grid">
+                <div class="service-meta">
+                    <h2>Warehousing & Storage</h2>
+                    <p>Secure, scalable, and highly disciplined technology-driven inventory storage structures built to match commercial processing expectations.</p>
+                </div>
+                <div class="service-details-grid">
+                    <div class="detail-item">
+                        <h3>Custom Environments</h3>
+                        <p>Warehouse-on-demand modeling processes look directly at individual client directives (location parameters, climate ranges, handling specifics) to lock down and coordinate perfectly assigned environments.</p>
+                        <ul class="detail-list">
+                            <li>Climate controlled and ambient facilities</li>
+                            <li>Zoned high-frequency pick architecture configurations</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Visibility & Controls</h3>
+                        <p>Complete execution validation backed by cycle counting loops, strict security setups, and deep logging integrations.</p>
+                        <ul class="detail-list">
+                            <li>Scan-to-Location tracking lines</li>
+                            <li>24/7 dedicated physical security perimeters</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Block 2: Value-Added Services -->
+        <div class="service-block">
+            <div class="service-grid">
+                <div class="service-meta">
+                    <h2>Value-Added Services</h2>
+                    <p>Advanced product preparation metrics delivered with precise execution, maximizing supply chain adaptability at the point of distribution.</p>
+                </div>
+                <div class="service-details-grid">
+                    <div class="detail-item">
+                        <h3>Kitting & Assembly</h3>
+                        <p>Complex multi-part kits, structural bundle designs, and light assembly configurations prepared directly for dynamic commerce channels.</p>
+                        <ul class="detail-list">
+                            <li>Sequencing & Just-In-Time production fulfillment</li>
+                            <li>Specialized boxing, insert placements, and polybagging</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Compliance & Inspection</h3>
+                        <p>Rigorous verification metrics that preserve client quality standards while aligning perfectly with retail barcode regulations.</p>
+                        <ul class="detail-list">
+                            <li>Functional and visual quality evaluations</li>
+                            <li>Compliance label adaptation audits</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Block 3: Shipping & Distribution -->
+        <div class="service-block">
+            <div class="service-grid">
+                <div class="service-meta">
+                    <h2>Shipping & Distribution</h2>
+                    <p>Strategic carrier-agnostic outbound freight orchestration structured around clear operational service level expectations.</p>
+                </div>
+                <div class="service-details-grid">
+                    <div class="detail-item">
+                        <h3>Orchestration Frameworks</h3>
+                        <p>LTL freight management alongside small parcel layouts using automated carrier cost optimization algorithms.</p>
+                        <ul class="detail-list">
+                            <li>Real-time automated status tracking outputs</li>
+                            <li>Flexible multi-tier returns handling routing</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Last-Mile Delivery</h3>
+                        <p>Direct B2B distribution nodes configured along tailored last-mile paths with white-glove setup alternatives.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Block 4: IT Services -->
+        <div class="service-block">
+            <div class="service-grid">
+                <div class="service-meta">
+                    <h2>Logistics IT Services</h2>
+                    <p>Custom technology integrations to bridge physical operations directly into enterprise business platforms for end-to-end operational awareness.</p>
+                </div>
+                <div class="service-details-grid">
+                    <div class="detail-item">
+                        <h3>System Integrations</h3>
+                        <p>Custom logistics engineering architecture that synchronizes direct transactional notifications into your native platform layouts.</p>
+                        <ul class="detail-list">
+                            <li>Modern API and traditional EDI connectivity lines</li>
+                            <li>JDE and extensive enterprise ERP data integration pipelines</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Analytics & Reporting</h3>
+                        <p>Operational summary tools mapping inventory allocation metrics, shipment trends, and process metrics.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Raywood<span>Industries</span></h3>
+                    <p>We partner with manufacturers and distributors to deliver tailored logistics and IT solutions from secure warehousing to automated order fulfillment and last-mile delivery.</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Corporate Contacts</h4>
+                    <p>Email: info@raywoodind.com</p>
+                    <p>Phone: (313) 729-1400</p>
+                    <p>Address: 440 Burroughs St. Suite 612, Detroit, MI 48202</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Raywood Industries. All Rights Reserved.</p>
+                <p>Custom warehousing solutions for automotive, retail, and industrial products.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
